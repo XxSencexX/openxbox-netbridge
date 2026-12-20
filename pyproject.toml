@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openxbox-netbridge"
+version = "0.1.0"
+description = "Open-source network diagnostics and profile tooling for modded original Xbox consoles"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "OpenXbox NetBridge contributors" }]
+dependencies = []
+
+[project.scripts]
+xbox-netbridge = "xboxnetbridge.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
